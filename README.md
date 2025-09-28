@@ -37,4 +37,7 @@ npm run dev   # http://localhost:5173
 * Bu projede Pinia, seçilen para birimlerini, miktarı, son alınan kuru ve localStorage entegrasyonunu yönetmek için kullanılır.
 * Böylece farklı bileşenler arasında veri tutarlılığı ve kalıcılık sağlanır.
 
+<img width="1002" height="432" alt="image" src="https://github.com/user-attachments/assets/59cb784e-67de-475f-81fe-ec9b98a173a5" />
+
+
 
